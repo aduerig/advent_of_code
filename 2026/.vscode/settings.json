@@ -1,0 +1,21 @@
+{
+    // Same as ../.vscode/settings.json, for when this folder is opened on its own.
+    // No AI help in this project: Advent of Code is solved by hand.
+    "chat.disableAIFeatures": true,
+    "editor.inlineSuggest.enabled": false,
+    "github.copilot.nextEditSuggestions.enabled": false,
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "yaml": false,
+        "scminput": false
+    },
+
+    // Ruff formats Python on save.
+    "editor.formatOnSave": true,
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff",
+        "editor.formatOnSave": true
+    }
+}

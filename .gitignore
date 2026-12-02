@@ -6,7 +6,9 @@ other*
 13
 *.temp
 temp/
-.vscode
+**/.vscode/*
+!/.vscode/settings.json
+!/2026/.vscode/settings.json
 out
 perf.data
 perf.data.old
