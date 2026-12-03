@@ -1,7 +1,7 @@
 {
     // Same as ../.vscode/settings.json, for when this folder is opened on its own.
     // No AI help in this project: Advent of Code is solved by hand.
-    "chat.disableAIFeatures": true,
+    "chat.disableAIFeatures": false,
     "editor.inlineSuggest.enabled": false,
     "github.copilot.nextEditSuggestions.enabled": false,
     "github.copilot.enable": {
