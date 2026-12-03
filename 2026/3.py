@@ -42,3 +42,6 @@ print(squares)
 
 # too high
 # 39756
+
+# too low
+# 115
